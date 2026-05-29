@@ -17,7 +17,7 @@
     "url": "https://github.com/lineaje-labs-gos/mwilliamson-mammoth.js"
   },
   "dependencies": {
-    "@xmldom/xmldom": "^0.8.6",
+    "@xmldom/xmldom": "0.9.10",
     "argparse": "~1.0.3",
     "base64-js": "^1.5.1",
     "bluebird": "~3.4.0",
@@ -38,7 +38,7 @@
     "mocha": "~2.2.5",
     "temp": "^0.9.4",
     "typescript": "^5.0.4",
-    "uglify-js": "~2.4.8"
+    "uglify-js": "^3.19.3"
   },
   "browser": {
     "./lib/unzip.js": "./browser/unzip.js",
@@ -66,5 +66,11 @@
   "volta": {
     "node": "16.18.1",
     "npm": "8.19.2"
+  },
+  "overrides": {
+    "@xmldom/xmldom": "0.9.10"
+  },
+  "resolutions": {
+    "@xmldom/xmldom": "0.9.10"
   }
 }
